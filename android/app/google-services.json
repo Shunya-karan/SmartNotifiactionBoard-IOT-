@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "488054741571",
+    "project_id": "smartnoticeboard-c5f07",
+    "storage_bucket": "smartnoticeboard-c5f07.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:488054741571:android:61f33ac949e20f517e92f6",
+        "android_client_info": {
+          "package_name": "com.example.smartnotification"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDjTchZJTdg75inhxu4OAVG3w29j9TuHHk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
